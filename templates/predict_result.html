@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>نتيجة التوقع</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+    <h2> نتيجة التوقع</h2>
+
+    <p>العربية: {{ arabic }}</p>
+    <p>الفرنسية: {{ french }}</p>
+    <p>الإنجليزية: {{ english }}</p>
+    <p>الرياضيات: {{ math }}</p>
+    <p>الفيزياء: {{ physics }}</p>
+    <p>التربية الإسلامية: {{ islamic }}</p>
+    <p>العلوم: {{ science }}</p>
+
+    <h3> التوقع النهائي: {{ result }}</h3>
+
+    <a class="btn" href="/predict"> تجربة جديدة</a>
+</div>
+</body>
+</html>

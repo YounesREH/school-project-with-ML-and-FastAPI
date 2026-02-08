@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>إدخال العلامات</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>إدخال العلامات</h2>
+
+    <form method="post" action="/students/{{ student_id }}/grades">
+
+        <label>العربية</label><input type="number" step="0.01" name="arabic" required>
+        <label>الفرنسية</label><input type="number" step="0.01" name="french" required>
+        <label>الإنجليزية</label><input type="number" step="0.01" name="english" required>
+        <label>الرياضيات</label><input type="number" step="0.01" name="math" required>
+        <label>الفيزياء</label><input type="number" step="0.01" name="physics" required>
+        <label>التربية الإسلامية</label><input type="number" step="0.01" name="islamic" required>
+        <label>العلوم</label><input type="number" step="0.01" name="science" required>
+
+        <br><br>
+        <button class="btn" type="submit"> حفظ العلامات</button>
+        <a class="btn" href="/">رجوع</a>
+    </form>
+</div>
+
+</body>
+</html>

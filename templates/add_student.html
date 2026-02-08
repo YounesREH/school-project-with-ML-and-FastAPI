@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>إضافة طالب</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>إضافة طالب جديد</h2>
+
+    <form method="post">
+        <label>اسم الطالب</label>
+        <input type="text" name="name" required>
+
+        <label>العمر</label>
+        <input type="number" name="age" required>
+
+        <label>السنة الدراسية</label>
+        <input type="number" name="grade" min="1" max="4" required>
+
+        <br><br>
+        <button class="btn" type="submit"> حفظ</button>
+        <a class="btn" href="/">إلغاء</a>
+    </form>
+</div>
+
+</body>
+</html>
+

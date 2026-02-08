@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>تفاصيل الطالب</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2> تفاصيل الطالب</h2>
+
+    <table>
+        <tr><th>المعلومة</th><th>القيمة</th></tr>
+        <tr><td>الاسم</td><td>{{ student[0] }}</td></tr>
+        <tr><td>العمر</td><td>{{ student[1] }}</td></tr>
+        <tr><td>السنة</td><td>{{ student[2] }}</td></tr>
+
+        <tr><td>العربية</td><td>{{ student[3] }}</td></tr>
+        <tr><td>الفرنسية</td><td>{{ student[4] }}</td></tr>
+        <tr><td>الإنجليزية</td><td>{{ student[5] }}</td></tr>
+        <tr><td>الرياضيات</td><td>{{ student[6] }}</td></tr>
+        <tr><td>الفيزياء</td><td>{{ student[7] }}</td></tr>
+        <tr><td>التربية الإسلامية</td><td>{{ student[8] }}</td></tr>
+        <tr><td>العلوم</td><td>{{ student[9] }}</td></tr>
+
+        <tr>
+            <td>المعدل</td>
+            <td class="average">{{ student[10] }}</td>
+        </tr>
+
+        <tr>
+            <td>النتيجة</td>
+            <td>
+                {% if student[11] == "ناجح" %}
+                    <span class="success"> ناجح</span>
+                {% else %}
+                    <span class="fail"> راسب</span>
+                {% endif %}
+            </td>
+        </tr>
+    </table>
+
+    <br>
+    <a class="btn" href="/">رجوع</a>
+</div>
+
+</body>
+</html>

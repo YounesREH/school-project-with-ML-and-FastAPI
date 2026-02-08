@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>طلاب السنة {{ grade }}</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2> طلاب السنة {{ grade }}</h2>
+
+    {% if students %}
+    <table>
+        <tr>
+            <th>الاسم</th>
+            <th>إجراءات</th>
+        </tr>
+
+        {% for s in students %}
+        <tr>
+            <td>
+                <a href="/student/{{ s[0] }}">{{ s[1] }}</a>
+            </td>
+            <td>
+                <a class="btn" href="/add-grades/{{ s[0] }}"> إدخال العلامات</a>
+                <a class="btn" href="/delete/{{ s[0] }}"> حذف</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+    {% else %}
+        <p style="text-align:center">لا يوجد طلاب</p>
+    {% endif %}
+
+    <div style="margin-top:20px; text-align:center">
+        <a class="btn" href="/"> رجوع</a>
+    </div>
+</div>
+
+</body>
+</html>
+

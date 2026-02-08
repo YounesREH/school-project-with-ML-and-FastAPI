@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>نتائج كل الطلاب</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2> نتائج كل الطلاب</h2>
+
+    {% if results %}
+    <table>
+        <tr>
+            <th>الاسم</th>
+            <th>السنة</th>
+            <th>المعدل</th>
+            <th>النتيجة</th>
+            <th>تفاصيل</th>
+        </tr>
+
+        {% for r in results %}
+        <tr>
+            <td>{{ r[1] }}</td>
+            <td>{{ r[2] }}</td>
+            <td class="average">{{ r[3] }}</td>
+            <td>
+                {% if r[4] == "ناجح" %}
+                    <span class="success"> ناجح</span>
+                {% else %}
+                    <span class="fail">راسب</span>
+                {% endif %}
+            </td>
+            <td>
+                <a class="btn" href="/student/{{ r[0] }}">عرض</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+    {% else %}
+        <p style="text-align:center">لا توجد نتائج بعد</p>
+    {% endif %}
+
+    <br>
+    <div style="text-align:center">
+        <a class="btn" href="/">رجوع</a>
+    </div>
+</div>
+
+</body>
+</html>
